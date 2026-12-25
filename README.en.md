@@ -4,11 +4,12 @@
 
 [![npm version](https://img.shields.io/npm/v/dsh-subagent-office.svg)](https://www.npmjs.com/package/dsh-subagent-office)
 [![license](https://img.shields.io/npm/l/dsh-subagent-office.svg)](LICENSE)
+[![GitHub](https://img.shields.io/badge/GitHub-aazjzkskkw%2Fdsh--subagent--office-181717?logo=github)](https://github.com/aazjzkskkw/dsh-subagent-office)
 ![DSH](https://img.shields.io/badge/DSH-0.4.x-2f6fed)
 
 [中文](README.md) | English
 
-![Agent office: Q-version whale girls at their desks inside the Session panel](https://raw.githubusercontent.com/aazjzkskkw/dsh-subagent-office/main/docs/preview.svg)
+![Agent office: Q-version whale girls at their desks inside the Session panel](https://cdn.jsdelivr.net/gh/aazjzkskkw/dsh-subagent-office@main/docs/preview.svg)
 
 ## What is this?
 
@@ -116,4 +117,5 @@ npm run embed:whale               # re-embed after changing assets/whale-girl
 
 ## Changelog
 
+- **0.1.1** (2026-12-25): README preview image moved to a jsDelivr URL and a GitHub badge was added; otherwise identical to 0.1.0.
 - **0.1.0** (2026-12-25): first release. Q-version whale-girl desks, seven states, task sticky notes, click-to-open, count badge, accessible labels, localized durations and reduced-motion support.

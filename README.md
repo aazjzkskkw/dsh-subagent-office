@@ -5,11 +5,12 @@
 [![npm version](https://img.shields.io/npm/v/dsh-subagent-office.svg)](https://www.npmjs.com/package/dsh-subagent-office)
 [![npm downloads](https://img.shields.io/npm/dm/dsh-subagent-office.svg)](https://www.npmjs.com/package/dsh-subagent-office)
 [![license](https://img.shields.io/npm/l/dsh-subagent-office.svg)](LICENSE)
+[![GitHub](https://img.shields.io/badge/GitHub-aazjzkskkw%2Fdsh--subagent--office-181717?logo=github)](https://github.com/aazjzkskkw/dsh-subagent-office)
 ![DSH](https://img.shields.io/badge/DSH-0.4.x-2f6fed)
 
 中文 | [English](README.en.md)
 
-![子代理办公室：会话面板里坐在工位上的 Q 版鲸鱼娘、状态灯与任务便签](https://raw.githubusercontent.com/aazjzkskkw/dsh-subagent-office/main/docs/preview.svg)
+![子代理办公室：会话面板里坐在工位上的 Q 版鲸鱼娘、状态灯与任务便签](https://cdn.jsdelivr.net/gh/aazjzkskkw/dsh-subagent-office@main/docs/preview.svg)
 
 ## 这是什么
 
@@ -129,4 +130,5 @@ npm run embed:whale               # 修改 assets/whale-girl 后重新内嵌
 
 ## 更新日志
 
+- **0.1.1**（2026-12-25）：README 展示图改用 jsDelivr 链接、补充 GitHub 徽章；其余与 0.1.0 相同。
 - **0.1.0**（2026-12-25）：首次发布。Q 版鲸鱼娘工位、七种状态、任务便签、点击跳转、数量徽标、无障碍标签、本地化耗时与 reduced-motion 支持。

@@ -4,7 +4,7 @@
 
 ## Key facts
 
-- Package: dsh-subagent-office (npm), version 0.1.0
+- Package: dsh-subagent-office (npm), version 0.1.1
 - Repository: https://github.com/aazjzkskkw/dsh-subagent-office
 - npm page: https://www.npmjs.com/package/dsh-subagent-office
 - License: MIT (plugin code). Q-version whale-girl artwork is from dsh-whale-musume (MIT, © 2026 Sutera-Diffusus) — see THIRD_PARTY_NOTICES.md.

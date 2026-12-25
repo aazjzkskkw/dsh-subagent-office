@@ -1,6 +1,6 @@
 {
   "name": "dsh-subagent-office",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "子代理办公室 Agent Office — DeepSeek Harness (DSH) 插件：把 subagent / Agent Team 多智能体画成会话面板里的 Q 版鲸鱼娘工位，实时显示工作中、等你审批、已完成、出状况与任务便签，点击直达对应会话。Visual multi-agent dashboard for DSH.",
   "type": "module",
   "license": "MIT",
