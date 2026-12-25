@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Agent office",
+    "description": "DSH subagent visualization plugin: draws every subagent and Agent Team member as a Q-version whale-girl desk in a tiny office inside the Session panel — name, working/waiting for you/done/stopped/trouble state, elapsed time, shared-task note and click-to-open navigation. Reads existing local Session state only; no extra model calls and no external data transfer.",
+    "detail": "docs/DETAIL.md"
+  }
+}

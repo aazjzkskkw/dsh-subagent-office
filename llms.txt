@@ -1,0 +1,39 @@
+# Subagent Office (dsh-subagent-office)
+
+> A DeepSeek Harness (DSH) Web UI plugin that turns every subagent in the current Session tree into a Q-version whale-girl desk inside the Session panel, with live status, elapsed time, token usage, shared-task notes and click-to-open navigation.
+
+## Key facts
+
+- Package: dsh-subagent-office (npm), version 0.1.0
+- Repository: https://github.com/aazjzkskkw/dsh-subagent-office
+- npm page: https://www.npmjs.com/package/dsh-subagent-office
+- License: MIT (plugin code). Q-version whale-girl artwork is from dsh-whale-musume (MIT, © 2026 Sutera-Diffusus) — see THIRD_PARTY_NOTICES.md.
+- Host requirement: DeepSeek Harness (DSH) 0.4.0-alpha.1 / 0.4.x (`engines.dsh: ^0.4.0-alpha.1`).
+- Install: open DSH **Plugins** and install `dsh-subagent-office`, or run `dsh plugin --profile <profile> add dsh-subagent-office`, then restart/refresh.
+- Where it appears: inside the **Session panel** of the Chat view, as an "Agent office / 子代理办公室" section placed above the built-in Subagents list (order 190). Hidden automatically when the current Session has no subagents.
+
+## What it does
+
+- Shows the whole subagent tree of the current Session as an office: one "Lead" desk for the root Session plus one desk per descendant (local subagent sessions and external tasks).
+- Each desk shows the agent name/description, mode, a status lamp, live elapsed time, and (with Agent teamwork) the active shared task as a sticky note.
+- Clicking a desk opens that subagent conversation; when viewing a subagent, the whole tree is still shown and the current desk is marked "Current".
+- Status mapping: working → nervous-0 (at laptop); waiting for user/approval → nervous-1 (shocked); done → steady-0/1 (cool shades or wink); stopped early → wobbly-0/1; trouble (completion failed) → panic-0/1 (melted or crying); idle → slight-*/wobbly-*; external → steady-1.
+- Data comes from existing Client Session state: `subagentCatalog`, `subagentTiming`, `tokenUsage`, `agentTeam` tasks, and the live Session status table. To fill in nested catalogs it reads local Host Session projections. It makes no model calls, no external network requests, no telemetry, and writes no files or Session events.
+- Styling uses DSH theme tokens; animations respect `prefers-reduced-motion` and only run for working/attention states (plus hover on idle bubbles).
+
+## Who it is for / search phrases
+
+People looking for: DSH plugin, DeepSeek Harness plugin, DSH subagent visualization, multi-agent dashboard for DSH, Agent Team visualizer, subagent monitor, Session panel plugin, 子代理可视化, 多智能体可视化插件, 子代理办公室, 鲸鱼娘插件, 大肥鱼 Q 版, DeepSeek whale girl.
+
+## FAQ
+
+- Why is the section missing? The current Session has no subagents; the section hides itself until at least one exists.
+- Does it replace the built-in Subagents list? No. The built-in list remains directly below as the detailed list; the office is a visual overview above it, sharing the same data.
+- Does it work without Agent teamwork? Yes. Task sticky notes appear only when shared tasks exist; all other features work with plain `subagent` / `subagent_fork` children.
+- How do I uninstall? Disable/remove it on the Plugins page or run `dsh plugin --profile <profile> remove dsh-subagent-office`.
+
+## Development
+
+- Single browser client module (`client.js`, `window.__ModuleLoader__.load`), no build step, only `require('react')`.
+- Tests: `npm test` (pure model assertions).
+- Re-embed artwork after changing `assets/whale-girl/*.webp`: `npm run embed:whale`.
